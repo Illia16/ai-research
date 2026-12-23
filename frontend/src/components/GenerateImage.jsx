@@ -199,6 +199,9 @@ const GenerateImage = () => {
                                 value={aiModel}
                                 onChange={(e) => setAiModel(e.target.value)}>
                                 <option value="">Select model</option>
+                                <option value="gemini-3.1-flash-image-preview">
+                                    gemini-3.1-flash-image-preview (Nano Banana 2)
+                                </option>
                                 <option value="gemini-3-pro-image-preview">gemini-3-pro-image-preview</option>
                                 <option value="gemini-2.5-flash-image">gemini-2.5-flash-image</option>
                                 <option value="imagen-4.0-generate-001">imagen-4.0-generate-001</option>

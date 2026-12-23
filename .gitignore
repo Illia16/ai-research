@@ -30,3 +30,6 @@ backend/uploads
 # Python
 __pycache__
 db.sqlite3
+
+frontend/public/images
+frontend/public/videos

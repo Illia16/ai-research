@@ -80,15 +80,15 @@ def generateImage(request):
 
     saved_paths = []
 
-    if modelName == "gemini-2.5-flash-image" or modelName == "gemini-3-pro-image-preview":
+    if modelName in ("gemini-2.5-flash-image", "gemini-3-pro-image-preview", "gemini-3.1-flash-image-preview"):
         client = genai.Client(api_key=GEMINI_API_KEY)
         response = client.models.generate_content(
             model=modelName,
             contents=[text],
             config=types.GenerateContentConfig(
-                tools=[{"google_search": {}}] if "gemini-3-pro-image-preview" in modelName else None,
+                tools=[{"google_search": {}}] if ("gemini-3-pro-image-preview" in modelName) else None,
                 response_modalities=['TEXT', 'IMAGE'],
-                image_config={'image_size': resolution} if "gemini-3-pro-image-preview" in modelName else None,
+                image_config={'image_size': resolution} if ("gemini-3-pro-image-preview" in modelName) else None,
             )
         )
         print(response)
@@ -176,7 +176,7 @@ def editImage(request):
     fileName += f"___{uniqueId}"
     saved_paths = []
 
-    if modelName == "gemini-2.5-flash-image" or modelName == "gemini-3-pro-image-preview":
+    if modelName in ("gemini-2.5-flash-image", "gemini-3-pro-image-preview", "gemini-3.1-flash-image-preview"):
         client = genai.Client(api_key=GEMINI_API_KEY, http_options={'api_version': 'v1alpha'})
         response = client.models.generate_content(
             model=modelName,
@@ -189,12 +189,12 @@ def editImage(request):
                 )
             ],
             config=types.GenerateContentConfig(
-                tools=[{"google_search": {}}] if "gemini-3-pro-image-preview" in modelName else None,
+                tools=[{"google_search": {}}] if ("gemini-3-pro-image-preview" in modelName or "gemini-3.1-flash-image-preview" in modelName) else None,
                 response_modalities=['TEXT', 'IMAGE'],
-                image_config={'image_size': resolution} if "gemini-3-pro-image-preview" in modelName else None,
+                image_config={'image_size': resolution} if ("gemini-3-pro-image-preview" in modelName or "gemini-3.1-flash-image-preview" in modelName) else None,
             ),
         )
-        print(response)
+        print(f"Response editImage: {response}")
 
         prompt_text = text  # Default to original prompt
         for part in response.parts:

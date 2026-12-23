@@ -420,7 +420,7 @@
                 "ai": "geminiai"
             },
             "kids_jumping_into_snowdrifts_having___352ce528-1d7b-4336-b5ae-0625429d302b": {
-                "prompt": "Joyful children are mid-air, leaping into deep, powdery snowdrifts. The scene is set in a vibrant winter wonderland with snow-covered pine trees in the background under a soft, overcast sky. Two children, bundled in colorful winter gear—one in a bright red jacket and blue snow pants, the other in a yellow jacket and green snow pants—are captured at the peak of their jump, arms outstretched and faces beaming with laughter. Snow is exploding around them from their impact, catching the subtle light. The perspective is slightly low-angle, emphasizing the height of their jump and the depth of the snow.",
+                "prompt": "Joyful children are mid-air, leaping into deep, powdery snowdrifts. The scene is set in a vibrant winter wonderland with snow-covered pine trees in the background under a soft, overcast sky. Two children, bundled in colorful winter gear\u2014one in a bright red jacket and blue snow pants, the other in a yellow jacket and green snow pants\u2014are captured at the peak of their jump, arms outstretched and faces beaming with laughter. Snow is exploding around them from their impact, catching the subtle light. The perspective is slightly low-angle, emphasizing the height of their jump and the depth of the snow.",
                 "aiModel": null,
                 "imageType": "generated-images",
                 "ai": "geminiai"
@@ -538,6 +538,12 @@
                 "aiModel": "gemini-3-pro-image-preview",
                 "imageType": "generated-images",
                 "ai": "geminiai"
+            },
+            "generate_a_birthday_card._use___5c1071bc-76f6-4b10-a087-9ffad0b85acd": {
+                "prompt": "Here is the birthday card for Yu-Wei, which brings together beautiful flowers and scenery from both Japan and Taiwan, along with your heartfelt message.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "generated-images",
+                "ai": "geminiai"
             }
         },
         "edited-images": {
@@ -588,9 +594,119 @@
                 "aiModel": null,
                 "imageType": "edited-images",
                 "ai": "geminiai"
+            },
+            "generate_a_team_fortress_2___3a2da365-ce74-455f-8844-8058c48e450f": {
+                "prompt": "Generate a Team Fortress 2 art with the people on the image. Blue team pushing cart on map goldrush first stage. Sniper (left person), soldier (middle person), and engineer (right person).",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "generate_a_team_fortress_2___38ccb03b-217b-4bdb-978b-54cef52219a9": {
+                "prompt": "Generate a Team Fortress 2 art with the people on the image. Blue team pushing cart on map goldrush first stage. Sniper (left person), heavy (middle person), and medic (right person). Our faces must be prominently visible.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "generate_a_team_fortress_2___af698dbe-33e0-4a0c-87e9-47a425ef8259": {
+                "prompt": "Generate a Team Fortress 2 art with the people on the image. Blue team pushing cart on map goldrush first stage. Sniper (left person), heavy (middle person), and medic (right person). Our faces must be prominently visible.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "generate_a_team_fortress_2___97bdc53e-f90c-47c0-8abb-5194573bc4ac": {
+                "prompt": "I\u2019ve transformed you and your friends into the characters you requested! Here is the BLUE team\u2014featuring you all as the Sniper, Heavy, and Medic\u2014pushing the cart on Gold Rush.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "this_is_my_school_teacher.___87494261-f97a-45b5-990a-66bbb6a564cd": {
+                "prompt": "This is my school teacher. Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "this_is_my_school_teacher.___620830a0-c1ad-41a4-b6c1-0159108f80f0": {
+                "prompt": "Here is a high-resolution version of the photo you provided. I have enhanced the clarity of your teacher, sharpened the details of her clothing, and improved the overall lighting and focus of the classroom scene.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "this_is_my_school_teacher.___7fabc7b8-a3eb-497a-9e4c-94727d2665ce": {
+                "prompt": "This is my school teacher. Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___1fefb02c-70b5-4159-844f-b7a094eb0e7a": {
+                "prompt": "Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___8f5b9a30-91a0-4f18-816b-fe7cfef0a581": {
+                "prompt": "Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___1f06e05a-0bc7-49e9-8d11-507a710c7609": {
+                "prompt": "Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___1a883b82-e417-44ec-836e-a35cc18a2bb6": {
+                "prompt": "Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___5c704e8a-5fb7-4136-bb0a-3d86fd3828e9": {
+                "prompt": "Certainly! Here is a higher-quality version of your photograph with improved clarity, color, and lighting.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___20b51878-6f7a-46d8-8ae2-7fb45b583405": {
+                "prompt": "Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___0ee4fb74-41df-4a86-b286-6b28130c7088": {
+                "prompt": "I have significantly improved the quality of your image by enhancing the clarity and detail of the man speaking, as well as the surrounding crowd. You'll notice much sharper text on the document he's holding, clearer features on the people in the background, and richer colors throughout the scene.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___ff9ada0f-205d-4887-a3f4-78ce0888b0ed": {
+                "prompt": "I have generated a higher-resolution version of your photo, improving the overall clarity and sharpness to make the details\u2014such as the balloons and the people in the crowd\u2014much more distinct.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___6bbf67e3-6f2d-42dd-80a8-cefd686d1a90": {
+                "prompt": "Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_make_a_better___73a116a7-6596-4831-81fb-d17b606fe56e": {
+                "prompt": "Can you make a better quality of this photo?",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "can_you_plz_make_a___e61f45d9-f843-42f4-a81a-64f2928d4db5": {
+                "prompt": "I have enhanced your image for the website. Since I can\u2019t know what your friend actually looks like, I have recreated the pose and attire with a generic subject while significantly improving the resolution and clarity.",
+                "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
             }
         },
         "variation-images": {},
-        "generated-videos": {}
+        "generated-videos": {
+            "bring_this_photo_to_live.___12658f39-31a5-4621-a046-6ae2e92a6b48__1": "Bring this photo to live. Make us wave and smile."
+        }
     }
 }
