@@ -13,7 +13,6 @@ const use = require("./open-ai/train_model/use");
 
 const generateImage = require("./open-ai/generateImage");
 const editImage = require("./open-ai/editImage");
-const variationImage = require("./open-ai/variationImage");
 const {
     generateVideo,
     pollVideoGeneration,
@@ -84,10 +83,10 @@ app.post("/api/use", async (req, res) => {
 // Generate image endpoint
 app.post("/api/generate-image", async (req, res) => {
     const body = req.body;
-    const { prompt, imageStyle, aiModel, background, numberOfImages } = body;
+    const { prompt, aiModel, background, numberOfImages } = body;
 
     try {
-        const result = await generateImage(prompt, imageStyle, aiModel, background, numberOfImages);
+        const result = await generateImage(prompt, aiModel, background, numberOfImages);
         res.json({ message: "Code generated successfully.", data: result, ai: "openai" });
     } catch (error) {
         console.error("Error processing use:", error);
@@ -99,7 +98,7 @@ app.post("/api/generate-image", async (req, res) => {
 // Edit image endpoint
 app.post("/api/edit-image", upload.fields([{ name: "imageToEdit" }, { name: "imageMask" }]), async (req, res) => {
     const files = req.files;
-    const { imageEditPrompt, aiModel, background, input_fidelity, numberOfImages } = req.body;
+    const { imageEditPrompt, aiModel, background, numberOfImages } = req.body;
     const imageToEditPath = files.imageToEdit[0].path; // only one image to edit
     const imageMaskPath = files?.imageMask?.[0]?.path || null; // mask can be skipped if included in imageToEdit
 
@@ -110,45 +109,12 @@ app.post("/api/edit-image", upload.fields([{ name: "imageToEdit" }, { name: "ima
             imageEditPrompt,
             aiModel,
             background,
-            input_fidelity,
             numberOfImages,
         });
         res.json({ message: "Image edited successfully.", data: result, ai: "openai" });
     } catch (error) {
         console.error("Error processing use:", error);
         res.status(500).json({ error: error.message });
-    }
-});
-
-// Variation image endpoint
-app.post("/api/variation-image", upload.single("imageVariation"), async (req, res) => {
-    if (!req.file) {
-        return res.status(400).json({ error: "No file uploaded." });
-    }
-    const { numberOfImages } = req.body;
-
-    // example:
-    // req.file {
-    //     fieldname: 'imageVariation',
-    //     originalname: 'valley.png',
-    //     encoding: '7bit',
-    //     mimetype: 'image/png',
-    //     destination: 'uploads/',
-    //     filename: 'valley.png',
-    //     path: 'uploads/valley.png',
-    //     size: 1219370
-    //   }
-
-    try {
-        const result = await variationImage({
-            imageToEdit: req.file.path,
-            imageName: req.file.originalname,
-            numberOfImages,
-        });
-        res.json({ message: "Image variation processed successfully.", data: result, ai: "openai" });
-    } catch (error) {
-        console.error("Error processing image:", error);
-        res.status(500).json({ error: "Internal server error." });
     }
 });
 

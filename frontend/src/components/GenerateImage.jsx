@@ -1,4 +1,5 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
+import { DEFAULT_IMAGE_MODEL, imageModelOptions } from "../openaiModels";
 
 // const img1 = require("../../src/images/generated-images/geminiai/React vs Vue as giant monsters.png");
 
@@ -7,11 +8,10 @@ const GenerateImage = () => {
 
     // for all AI provides
     const [imagePrompt, setImagePrompt] = useState("");
-    const [aiModel, setAiModel] = useState("gpt-image-1");
+    const [aiModel, setAiModel] = useState(DEFAULT_IMAGE_MODEL);
     const [numberOfImages, setNumberOfImages] = useState(1);
 
     // openai
-    const [imageStyle, setImageStyle] = useState("");
     const [imageOpenAI, setImageOpenAI] = useState(""); // img result output
     const [imageBackground, setImageBackground] = useState("auto");
 
@@ -26,7 +26,6 @@ const GenerateImage = () => {
                 method: "POST",
                 body: JSON.stringify({
                     prompt: imagePrompt,
-                    imageStyle: imageStyle,
                     aiModel: aiModel,
                     background: imageBackground,
                     numberOfImages: numberOfImages,
@@ -119,59 +118,38 @@ const GenerateImage = () => {
                                 value={aiModel}
                                 onChange={(e) => setAiModel(e.target.value)}>
                                 <option value="">Select model</option>
-                                <option value="gpt-image-1">gpt-image-1 (default)</option>
-                                <option value="dall-e-3">Dall-e 3</option>
-                                <option value="dall-e-2">Dall-e 2</option>
+                                {imageModelOptions}
                             </select>
                         </label>
                     </div>
 
-                    {aiModel === "gpt-image-1" && (
-                        <>
-                            <div className="form_el">
-                                <label>
-                                    <select
-                                        name="imageBackground"
-                                        id="imageBackground"
-                                        value={imageBackground}
-                                        onChange={(e) => setImageBackground(e.target.value)}>
-                                        <option value="">Select background</option>
-                                        <option value="auto">auto</option>
-                                        <option value="transparent">transparent</option>
-                                        <option value="opaque">opaque</option>
-                                    </select>
-                                </label>
-                            </div>
-                            <div className="form_el">
-                                <label>
-                                    <input
-                                        type="number"
-                                        name="numberOfImages"
-                                        id="numberOfImages"
-                                        min="1"
-                                        max="10"
-                                        value={numberOfImages}
-                                        onChange={(e) => setNumberOfImages(Number(e.target.value))}
-                                    />
-                                </label>
-                            </div>
-                        </>
-                    )}
-                    {aiModel === "dall-e-3" && (
-                        <div className="form_el">
-                            <label>
-                                <select
-                                    name="imageStyle"
-                                    id="imageStyle"
-                                    value={imageStyle}
-                                    onChange={(e) => setImageStyle(e.target.value)}>
-                                    <option value="">Select style</option>
-                                    <option value="natural">Natural</option>
-                                    <option value="vivid">Vivid</option>
-                                </select>
-                            </label>
-                        </div>
-                    )}
+                    <div className="form_el">
+                        <label>
+                            <select
+                                name="imageBackground"
+                                id="imageBackground"
+                                value={imageBackground}
+                                onChange={(e) => setImageBackground(e.target.value)}>
+                                <option value="">Select background</option>
+                                <option value="auto">auto</option>
+                                <option value="transparent">transparent</option>
+                                <option value="opaque">opaque</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div className="form_el">
+                        <label>
+                            <input
+                                type="number"
+                                name="numberOfImages"
+                                id="numberOfImages"
+                                min="1"
+                                max="10"
+                                value={numberOfImages}
+                                onChange={(e) => setNumberOfImages(Number(e.target.value))}
+                            />
+                        </label>
+                    </div>
                     <button onClick={generateImageOpenAI} className="btn-primary">
                         Generage image OpenAI
                     </button>

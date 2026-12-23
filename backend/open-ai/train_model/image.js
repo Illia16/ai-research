@@ -4,10 +4,11 @@ const OpenAI = require("openai");
 const { apiKey } = require("../../secrets");
 const openai = new OpenAI({ apiKey });
 const helper = require("../../helper");
+const { aiModelNames } = require("../ENUM");
 
 module.exports = async function main(base64_image) {
     const response = await openai.chat.completions.create({
-        model: "gpt-4-vision-preview",
+        model: aiModelNames.gpt62Sol,
         messages: [
             {
                 role: "user",

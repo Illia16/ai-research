@@ -5,9 +5,8 @@ const { apiKey } = require("../secrets");
 const openai = new OpenAI({ apiKey });
 
 const helper = require("../helper");
-const { aiModelNames } = require("./ENUM");
 
-module.exports = async function main({ imageToEdit, imageMask, imageEditPrompt, aiModel, background, input_fidelity, numberOfImages }) {
+module.exports = async function main({ imageToEdit, imageMask, imageEditPrompt, aiModel, background, numberOfImages }) {
 
   const images = await Promise.all(
     imageToEdit.map(async (file) =>
@@ -20,8 +19,7 @@ module.exports = async function main({ imageToEdit, imageMask, imageEditPrompt, 
   const payload = {
     image: images,
     prompt: imageEditPrompt,
-    ...(aiModel === aiModelNames.gptImage1 && { background: background }),
-    ...(aiModel === aiModelNames.gptImage1 && { input_fidelity: input_fidelity }),
+    ...(background && { background: background }),
     ...(imageMask && { mask: fs.createReadStream(imageMask) }),
     model: aiModel,
     n: numberOfImages,
@@ -29,7 +27,6 @@ module.exports = async function main({ imageToEdit, imageMask, imageEditPrompt, 
     // output_format: "png",
     // partial_images: 0,
     // quality: "auto",
-    ...([aiModelNames.dallE2, aiModelNames.dallE3].includes(aiModel) && { response_format: "b64_json" }),
     // size: "auto",
     // stream: false,
     // user: "string",

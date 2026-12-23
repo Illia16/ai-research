@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { DEFAULT_IMAGE_MODEL, imageModelOptions } from "../openaiModels";
 
 const EditImage = () => {
     const [ai, setAi] = useState("openai");
@@ -7,12 +8,11 @@ const EditImage = () => {
     const [image, setImage] = useState(null); // can be multiple images
     const [image2, setImage2] = useState(null); // 2nd image (just one)
     const [imageEditPrompt, setImageEditPrompt] = useState("");
-    const [aiModel, setAiModel] = useState("gpt-image-1");
+    const [aiModel, setAiModel] = useState(DEFAULT_IMAGE_MODEL);
     const [numberOfImages, setNumberOfImages] = useState(1);
 
     // openai
     const [imageBackground, setImageBackground] = useState("auto");
-    const [input_fidelity, setInputFidelity] = useState("low");
 
     // geminiai
     const [resolution, setResolution] = useState("");
@@ -28,7 +28,6 @@ const EditImage = () => {
         formData.append("imageEditPrompt", imageEditPrompt);
         formData.append("aiModel", aiModel);
         imageBackground && formData.append("background", imageBackground);
-        input_fidelity && formData.append("input_fidelity", input_fidelity);
         formData.append("numberOfImages", numberOfImages);
 
         try {
@@ -149,40 +148,25 @@ const EditImage = () => {
                                 value={aiModel}
                                 onChange={(e) => setAiModel(e.target.value)}>
                                 <option value="">Select model</option>
-                                <option value="gpt-image-1">gpt-image-1 (default)</option>
-                                <option value="dall-e-3">Dall-e 3</option>
-                                <option value="dall-e-2">Dall-e 2</option>
+                                {imageModelOptions}
                             </select>
                         </label>
                     </div>
 
-                    {aiModel === "gpt-image-1" && (
-                        <div className="form_el">
-                            <label>
-                                <select
-                                    name="imageBackground"
-                                    id="imageBackground"
-                                    value={imageBackground}
-                                    onChange={(e) => setImageBackground(e.target.value)}>
-                                    <option value="">Select background</option>
-                                    <option value="auto">auto</option>
-                                    <option value="transparent">transparent</option>
-                                    <option value="opaque">opaque</option>
-                                </select>
-                            </label>
-                            <label>
-                                <select
-                                    name="input_fidelity"
-                                    id="input_fidelity"
-                                    value={input_fidelity}
-                                    onChange={(e) => setInputFidelity(e.target.value)}>
-                                    <option value="">Select input fidelity</option>
-                                    <option value="low">low</option>
-                                    <option value="high">high</option>
-                                </select>
-                            </label>
-                        </div>
-                    )}
+                    <div className="form_el">
+                        <label>
+                            <select
+                                name="imageBackground"
+                                id="imageBackground"
+                                value={imageBackground}
+                                onChange={(e) => setImageBackground(e.target.value)}>
+                                <option value="">Select background</option>
+                                <option value="auto">auto</option>
+                                <option value="transparent">transparent</option>
+                                <option value="opaque">opaque</option>
+                            </select>
+                        </label>
+                    </div>
 
                     <div className="form_el">
                         <label>

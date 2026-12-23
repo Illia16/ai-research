@@ -1,8 +1,7 @@
 module.exports = {
     aiModelNames: {
-        gptImage1: "gpt-image-1",
-        dallE3: "dall-e-3",
-        dallE2: "dall-e-2",
+        gpt62Sol: "gpt-6.2-sol",
+        // Shut down on Sep 24, 2026 together with the Videos API (no OpenAI replacement)
         sora2: "sora-2",
         sora2Pro: "sora-2-pro",
     },

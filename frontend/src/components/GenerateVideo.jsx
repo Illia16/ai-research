@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { videoModelOptions } from "../openaiModels";
 
 const GenerateVideo = () => {
     const [ai, setAi] = useState("openai");
@@ -6,7 +7,7 @@ const GenerateVideo = () => {
     // for all AI provides
     const [imageReference, setImageReference] = useState(null); // can be multiple images?
     const [videoGenPrompt, setVideoGenPrompt] = useState("");
-    const [aiModel, setAiModel] = useState("sora-2-pro");
+    const [aiModel, setAiModel] = useState("");
 
     // openai
     const [videoId, setVideoId] = useState(null);
@@ -289,10 +290,10 @@ const GenerateVideo = () => {
                                 value={aiModel}
                                 onChange={(e) => setAiModel(e.target.value)}>
                                 <option value="">Select model</option>
-                                <option value="sora-2-pro">sora-2-pro (default)</option>
-                                <option value="sora-2">sora-2</option>
+                                {videoModelOptions}
                             </select>
                         </label>
+                        <p>OpenAI shut down its Videos API on Sep 24, 2026. Use GeminiAI to generate videos.</p>
                     </div>
                     <div className="form_el">
                         <label>
@@ -326,7 +327,7 @@ const GenerateVideo = () => {
                         <button
                             onClick={() => generateVideoOpenAI(null)}
                             className="btn-primary"
-                            disabled={isGenerating}>
+                            disabled>
                             {isGenerating ? "Generating..." : "Generate Video with OpenAI"}
                         </button>
                     </div>
@@ -374,7 +375,7 @@ const GenerateVideo = () => {
                             </ul>
                         </div>
                     ) : (
-                        <button onClick={listVideosOpenAI} className="btn-primary">
+                        <button onClick={listVideosOpenAI} className="btn-primary" disabled>
                             List Videos OpenAI
                         </button>
                     )}
