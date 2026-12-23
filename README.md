@@ -21,6 +21,8 @@
     - cd backend_py
     - create a file `.env` with GeminiAI projectID `PROJECT_ID` as a secret:
         PROJECT_ID=[GOOGLE_CLOUD_PROJECT_NAME]
-    - Ensure appropriate Vertex AI `API & Services` are enabled
-    - python -m django --version (install python and django if needed)
-    - python manage.py runserver 4010
+    - Ensure the Gemini platform (formerly Vertex AI) API is enabled in `API & Services`
+    - Sign in to Google Cloud: gcloud auth application-default login
+    - python -m venv .venv (needs Python 3.11+)
+    - .venv\Scripts\python -m pip install -r requirements.txt
+    - .venv\Scripts\python manage.py runserver 4010

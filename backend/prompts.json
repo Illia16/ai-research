@@ -96,6 +96,12 @@
                 "aiModel": "gpt-image-1",
                 "imageType": "generated-images",
                 "ai": "openai"
+            },
+            "generate_happy_new_year_2027___cdc0e522-4e77-40b1-ac79-fe3df0829355": {
+                "prompt": "Generate Happy New Year 2027 postcard.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "generated-images",
+                "ai": "openai"
             }
         },
         "edited-images": {
@@ -426,7 +432,7 @@
                 "ai": "geminiai"
             },
             "kids_jumping_into_snowdrifts_having___352ce528-1d7b-4336-b5ae-0625429d302b": {
-                "prompt": "Joyful children are mid-air, leaping into deep, powdery snowdrifts. The scene is set in a vibrant winter wonderland with snow-covered pine trees in the background under a soft, overcast sky. Two children, bundled in colorful winter gear—one in a bright red jacket and blue snow pants, the other in a yellow jacket and green snow pants—are captured at the peak of their jump, arms outstretched and faces beaming with laughter. Snow is exploding around them from their impact, catching the subtle light. The perspective is slightly low-angle, emphasizing the height of their jump and the depth of the snow.",
+                "prompt": "Joyful children are mid-air, leaping into deep, powdery snowdrifts. The scene is set in a vibrant winter wonderland with snow-covered pine trees in the background under a soft, overcast sky. Two children, bundled in colorful winter gear\u2014one in a bright red jacket and blue snow pants, the other in a yellow jacket and green snow pants\u2014are captured at the peak of their jump, arms outstretched and faces beaming with laughter. Snow is exploding around them from their impact, catching the subtle light. The perspective is slightly low-angle, emphasizing the height of their jump and the depth of the snow.",
                 "aiModel": null,
                 "imageType": "generated-images",
                 "ai": "geminiai"
@@ -550,6 +556,12 @@
                 "aiModel": "gemini-3.1-flash-image-preview",
                 "imageType": "generated-images",
                 "ai": "geminiai"
+            },
+            "russian_version_of_sherlock_holmes___ff075ddf-a16d-41f9-93db-ed0788b0c57d": {
+                "prompt": "Russian version of Sherlock Holmes",
+                "aiModel": "gemini-3.1-flash-image",
+                "imageType": "generated-images",
+                "ai": "geminiai"
             }
         },
         "edited-images": {
@@ -620,7 +632,7 @@
                 "ai": "geminiai"
             },
             "generate_a_team_fortress_2___97bdc53e-f90c-47c0-8abb-5194573bc4ac": {
-                "prompt": "I’ve transformed you and your friends into the characters you requested! Here is the BLUE team—featuring you all as the Sniper, Heavy, and Medic—pushing the cart on Gold Rush.",
+                "prompt": "I\u2019ve transformed you and your friends into the characters you requested! Here is the BLUE team\u2014featuring you all as the Sniper, Heavy, and Medic\u2014pushing the cart on Gold Rush.",
                 "aiModel": "gemini-3.1-flash-image-preview",
                 "imageType": "edited-images",
                 "ai": "geminiai"
@@ -686,7 +698,7 @@
                 "ai": "geminiai"
             },
             "can_you_make_a_better___ff9ada0f-205d-4887-a3f4-78ce0888b0ed": {
-                "prompt": "I have generated a higher-resolution version of your photo, improving the overall clarity and sharpness to make the details—such as the balloons and the people in the crowd—much more distinct.",
+                "prompt": "I have generated a higher-resolution version of your photo, improving the overall clarity and sharpness to make the details\u2014such as the balloons and the people in the crowd\u2014much more distinct.",
                 "aiModel": "gemini-3.1-flash-image-preview",
                 "imageType": "edited-images",
                 "ai": "geminiai"
@@ -704,7 +716,7 @@
                 "ai": "geminiai"
             },
             "can_you_plz_make_a___e61f45d9-f843-42f4-a81a-64f2928d4db5": {
-                "prompt": "I have enhanced your image for the website. Since I can’t know what your friend actually looks like, I have recreated the pose and attire with a generic subject while significantly improving the resolution and clarity.",
+                "prompt": "I have enhanced your image for the website. Since I can\u2019t know what your friend actually looks like, I have recreated the pose and attire with a generic subject while significantly improving the resolution and clarity.",
                 "aiModel": "gemini-3.1-flash-image-preview",
                 "imageType": "edited-images",
                 "ai": "geminiai"
@@ -712,7 +724,8 @@
         },
         "variation-images": {},
         "generated-videos": {
-            "bring_this_photo_to_live.___12658f39-31a5-4621-a046-6ae2e92a6b48__1": "Bring this photo to live. Make us wave and smile."
+            "bring_this_photo_to_live.___12658f39-31a5-4621-a046-6ae2e92a6b48__1": "Bring this photo to live. Make us wave and smile.",
+            "bring_this_photo_to_live___5fc80450-3e60-41ec-bd53-5fe55f671b10__1": "Bring this photo to live"
         }
     }
 }

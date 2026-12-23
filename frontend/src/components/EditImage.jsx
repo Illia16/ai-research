@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { DEFAULT_IMAGE_MODEL, imageModelOptions } from "../openaiModels";
+import { geminiEditImageOptions } from "../geminiModels";
 
 const EditImage = () => {
     const [ai, setAi] = useState("openai");
@@ -47,14 +48,13 @@ const EditImage = () => {
     };
 
     const editImageGeminiAI = async () => {
-        if (!image || !imageEditPrompt || !aiModel || !numberOfImages) return;
+        if (!image || !imageEditPrompt || !aiModel) return;
 
         const formData = new FormData();
         formData.append("file", image[0]); // for Gemini, attach one (1st image)
         image[1] && formData.append("fileSecond", image[1]); // for Gemini, attach 2nd (2nd image) // input file attaches in aplhabetical order
         formData.append("prompt", imageEditPrompt);
         formData.append("modelName", aiModel);
-        formData.append("numberOfImages", numberOfImages);
         resolution && formData.append("resolution", resolution);
 
         try {
@@ -200,16 +200,7 @@ const EditImage = () => {
                                 value={aiModel}
                                 onChange={(e) => setAiModel(e.target.value)}>
                                 <option value="">Select model</option>
-                                <option value="gemini-3.1-flash-image-preview">
-                                    gemini-3.1-flash-image-preview (Nano Banana 2)
-                                </option>
-                                <option value="gemini-3-pro-image-preview">gemini-3-pro-image-preview</option>
-                                <option value="gemini-2.5-flash-image">gemini-2.5-flash-image</option>
-                                <option value="imagen-3.0-capability-001">imagen-3.0-capability-001</option>
-                                {/* todo: the below do not work with the current setup */}
-                                {/* <option value="imagen-3.0-capability-002">imagen-3.0-capability-002</option> */}
-                                {/* <option value="imagegeneration@006">imagegeneration@006</option> */}
-                                {/* <option value="imagegeneration@002">imagegeneration@002</option> */}
+                                {geminiEditImageOptions}
                             </select>
                         </label>
                     </div>
@@ -226,20 +217,6 @@ const EditImage = () => {
                                 <option value="2K">2K</option>
                                 <option value="4K">4K</option>
                             </select>
-                        </label>
-                    </div>
-
-                    <div className="form_el">
-                        <label>
-                            <input
-                                type="number"
-                                name="numberOfImagesGeminiAi"
-                                id="numberOfImagesGeminiAi"
-                                min="1"
-                                max="4"
-                                value={numberOfImages}
-                                onChange={(e) => setNumberOfImages(Number(e.target.value))}
-                            />
                         </label>
                     </div>
 

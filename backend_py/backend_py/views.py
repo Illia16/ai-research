@@ -13,14 +13,19 @@ from django.conf import settings
 
 # GeminiAI
 from google import genai
-from google.genai.types import HttpOptions, Part, GenerateContentConfig, RawReferenceImage
 from google.genai import types
 
 # Helpers
 from .helpers import react_component_names, save_prompt
 
 PROJECT_ID = os.getenv('PROJECT_ID')
-GEMINI_API_KEY = os.getenv('GEMINI_API_KEY')
+
+# gemini-3.1-flash-lite-image only supports 1K, so it does not get a resolution
+RESOLUTION_MODELS = ("gemini-3-pro-image", "gemini-3.1-flash-image")
+
+def get_client(location="global"):
+    # Gemini platform (formerly Vertex AI): billed to the Google Cloud project, not to AI Studio credits
+    return genai.Client(enterprise=True, project=PROJECT_ID, location=location)
 
 @csrf_exempt
 def handleImage(request):
@@ -35,14 +40,14 @@ def handleImage(request):
             f"'description' should outline the image content and if any javascript functionalities, "
             f"explicit css styles (example: color, background, font-size, width, display, position etc.)"
         )
-        client = genai.Client(vertexai=True, project=PROJECT_ID, location="us-central1");
+        client = get_client()
         response = client.models.generate_content(
-            model='gemini-2.5-flash',
+            model='gemini-3.8-flash',
             contents=[
                 types.Part.from_bytes(data=image_data, mime_type='image/png'),
                 types.Part.from_text(text=prompt)
             ],
-            config=GenerateContentConfig(
+            config=types.GenerateContentConfig(
                 response_mime_type="application/json",
             )
         )
@@ -63,8 +68,7 @@ def generateImage(request):
     data = json.loads(request.body)
     text = data.get('prompt', None)
     modelName = data.get('modelName', None)
-    number_of_images = data.get('numberOfImages', None)
-    resolution = data.get('resolution', '1K') # "1K", "2K", "4K"
+    resolution = data.get('resolution') or '1K' # "1K", "2K", "4K"
     uniqueId = str(uuid.uuid4())
 
     dirrProject = Path(settings.BASE_DIR_PROJECT)
@@ -80,61 +84,30 @@ def generateImage(request):
 
     saved_paths = []
 
-    if modelName in ("gemini-2.5-flash-image", "gemini-3-pro-image-preview", "gemini-3.1-flash-image-preview"):
-        client = genai.Client(api_key=GEMINI_API_KEY)
-        response = client.models.generate_content(
-            model=modelName,
-            contents=[text],
-            config=types.GenerateContentConfig(
-                tools=[{"google_search": {}}] if ("gemini-3-pro-image-preview" in modelName) else None,
-                response_modalities=['TEXT', 'IMAGE'],
-                image_config={'image_size': resolution} if ("gemini-3-pro-image-preview" in modelName) else None,
-            )
+    client = get_client()
+    response = client.models.generate_content(
+        model=modelName,
+        contents=[text],
+        config=types.GenerateContentConfig(
+            tools=[{"google_search": {}}] if modelName == "gemini-3-pro-image" else None,
+            response_modalities=['TEXT', 'IMAGE'],
+            image_config={'image_size': resolution} if modelName in RESOLUTION_MODELS else None,
         )
-        print(response)
+    )
+    print(response)
 
-        prompt_text = text  # Default to original prompt
-        for part in response.parts:
-            if part.text is not None:
-                prompt_text = part.text or text
-            elif part.inline_data is not None:
-                image = part.as_image()
-                image.save(f"{output_dir / fileName}.png")
-                saved_paths.append(f"/images/generated-images/geminiai/{fileName}.png")
-                # Save prompt when image is actually saved
-                save_prompt(
-                    fileName,
-                    prompt_text,
-                    "geminiai",
-                    "generated-images",
-                    {
-                        "aiModel": modelName,
-                        "imageType": "generated-images",
-                        "ai": "geminiai",
-                    }
-                )
-    else:
-        client = genai.Client(vertexai=True, project=PROJECT_ID, location="us-central1");
-        # Generate Image using other models
-        response = client.models.generate_images(
-            model=modelName,
-            prompt=text,
-            config=types.GenerateImagesConfig(
-                number_of_images=number_of_images,
-                include_rai_reason=True,
-                output_mime_type='image/jpeg',
-            ),
-        )
-        print(response)
-
-        for i, img in enumerate(response.generated_images, start=1):
-            fileImg = output_dir / f"{fileName}__{i}.png"
-            with open(fileImg, "wb") as f:
-                f.write(img.image.image_bytes)
-
+    prompt_text = text  # Default to original prompt
+    for part in response.parts:
+        if part.text is not None:
+            prompt_text = part.text or text
+        elif part.inline_data is not None:
+            image = part.as_image()
+            image.save(f"{output_dir / fileName}.png")
+            saved_paths.append(f"/images/generated-images/geminiai/{fileName}.png")
+            # Save prompt when image is actually saved
             save_prompt(
-                fileName + f"__{i}",
-                img.enhanced_prompt or text,
+                fileName,
+                prompt_text,
                 "geminiai",
                 "generated-images",
                 {
@@ -143,8 +116,6 @@ def generateImage(request):
                     "ai": "geminiai",
                 }
             )
-            print(f"Created output image {i} using {len(img.image.image_bytes)} bytes")
-            saved_paths.append(f"/images/generated-images/geminiai/{fileName}__{i}.png")
 
     return JsonResponse({'success': True, 'message': saved_paths, 'ai': 'geminiai'})
 
@@ -156,13 +127,11 @@ def editImage(request):
     image_fileSecond_bytes = request.FILES['fileSecond'].read() if 'fileSecond' in request.FILES else None
     text = request.POST.get('prompt')
     modelName = request.POST.get('modelName')
-    number_of_images = request.POST.get('numberOfImages', None)
-    resolution = request.POST.get('resolution', '1K') # "1K", "2K", "4K"
+    resolution = request.POST.get('resolution') or '1K' # "1K", "2K", "4K"
 
     print(f"Uploaded image size: {len(image_bytes)} bytes")
     print(f"text: {text}")
     print(f"modelName: {modelName}")
-    print(f"number_of_images: {number_of_images}")
 
     dirrProject = Path(settings.BASE_DIR_PROJECT)
     output_dir = dirrProject / "frontend" / "public" / "images" / "edited-images" / "geminiai"
@@ -176,78 +145,37 @@ def editImage(request):
     fileName += f"___{uniqueId}"
     saved_paths = []
 
-    if modelName in ("gemini-2.5-flash-image", "gemini-3-pro-image-preview", "gemini-3.1-flash-image-preview"):
-        client = genai.Client(api_key=GEMINI_API_KEY, http_options={'api_version': 'v1alpha'})
-        response = client.models.generate_content(
-            model=modelName,
-            contents=[
-                types.Part.from_text(text=text),
-                types.Part.from_bytes(data=image_bytes, mime_type="image/png", media_resolution=types.MediaResolution.MEDIA_RESOLUTION_HIGH),
-                *(
-                    [types.Part.from_bytes(data=image_fileSecond_bytes, mime_type="image/png")]
-                    if image_fileSecond_bytes else []
-                )
-            ],
-            config=types.GenerateContentConfig(
-                tools=[{"google_search": {}}] if ("gemini-3-pro-image-preview" in modelName or "gemini-3.1-flash-image-preview" in modelName) else None,
-                response_modalities=['TEXT', 'IMAGE'],
-                image_config={'image_size': resolution} if ("gemini-3-pro-image-preview" in modelName or "gemini-3.1-flash-image-preview" in modelName) else None,
-            ),
-        )
-        print(f"Response editImage: {response}")
+    client = get_client()
+    response = client.models.generate_content(
+        model=modelName,
+        contents=[
+            types.Part.from_text(text=text),
+            types.Part.from_bytes(data=image_bytes, mime_type="image/png"),
+            *(
+                [types.Part.from_bytes(data=image_fileSecond_bytes, mime_type="image/png")]
+                if image_fileSecond_bytes else []
+            )
+        ],
+        config=types.GenerateContentConfig(
+            tools=[{"google_search": {}}] if modelName in RESOLUTION_MODELS else None,
+            response_modalities=['TEXT', 'IMAGE'],
+            image_config={'image_size': resolution} if modelName in RESOLUTION_MODELS else None,
+        ),
+    )
+    print(f"Response editImage: {response}")
 
-        prompt_text = text  # Default to original prompt
-        for part in response.parts:
-            if part.text is not None:
-                prompt_text = part.text or text
-            elif part.inline_data is not None:
-                image = part.as_image()
-                image.save(f"{output_dir / fileName}.png")
-                saved_paths.append(f"/images/edited-images/geminiai/{fileName}.png")
-                # Save prompt when image is actually saved
-                save_prompt(
-                    fileName,
-                    prompt_text,
-                    "geminiai",
-                    "edited-images",
-                    {
-                        "aiModel": modelName,
-                        "imageType": "edited-images",
-                        "ai": "geminiai",
-                    }
-                )
-    else:
-        client = genai.Client(vertexai=True, project=PROJECT_ID, location="us-central1");
-        # Edit Image
-        raw_ref_image = RawReferenceImage(
-            reference_id=1,
-            reference_image=types.Image(image_bytes=image_bytes),
-        )
-
-        response = client.models.edit_image(
-            model=modelName,
-            prompt=text,
-            reference_images=[raw_ref_image],
-            config=types.EditImageConfig(
-                # edit_mode= "EDIT_MODE_INPAINT_INSERTION",
-                # person_generation="allow_all",
-                number_of_images=number_of_images,
-                include_rai_reason=True,
-                output_mime_type='image/png',
-                # output_compression_quality=100
-            ),
-        )
-        print(response)
-
-        for i, img in enumerate(response.generated_images, start=1):
-            fileImg = output_dir / f"{fileName}__{i}.png"
-
-            with open(fileImg, "wb") as f:
-                f.write(img.image.image_bytes)
-
+    prompt_text = text  # Default to original prompt
+    for part in response.parts:
+        if part.text is not None:
+            prompt_text = part.text or text
+        elif part.inline_data is not None:
+            image = part.as_image()
+            image.save(f"{output_dir / fileName}.png")
+            saved_paths.append(f"/images/edited-images/geminiai/{fileName}.png")
+            # Save prompt when image is actually saved
             save_prompt(
-                fileName + f"__{i}",
-                img.enhanced_prompt or text,
+                fileName,
+                prompt_text,
                 "geminiai",
                 "edited-images",
                 {
@@ -256,9 +184,6 @@ def editImage(request):
                     "ai": "geminiai",
                 }
             )
-            print(f"Created output image {i} using {len(img.image.image_bytes)} bytes")
-
-            saved_paths.append(f"/images/edited-images/geminiai/{fileName}__{i}.png")
 
     return JsonResponse({'success': True, 'message': saved_paths, 'ai': 'geminiai'})
 
@@ -319,18 +244,15 @@ def generateVideo(request):
 
     # return JsonResponse({'success': True, 'message': {'image_bytes': len(image_bytes), 'text': text, 'negative_prompt': negative_prompt, 'modelName': modelName, 'duration_seconds': duration_seconds}, 'ai': 'geminiai'})
 
-    client = genai.Client()
+    client = get_client("us-central1") # the only location that supports Veo 3.1
 
     try:
         operation = client.models.generate_videos(
-            prompt=text,
             model=modelName,
-            image=types.Image(image_bytes=image_bytes, mime_type=image_mime_type),
-            # source=types.GenerateVideosSource(
-            #     prompt=text,
-            #     image=types.Image(image_bytes=image_bytes, mime_type=image_mime_type),
-            #     # video=
-            # ),
+            source=types.GenerateVideosSource(
+                prompt=text,
+                image=types.Image(image_bytes=image_bytes, mime_type=image_mime_type),
+            ),
             config=types.GenerateVideosConfig(
                 # number_of_videos=number_of_videos,
                 duration_seconds=duration_seconds,
@@ -392,24 +314,18 @@ def generateVideo(request):
     fileName += f"___{uniqueId}"
     saved_paths = []
 
-    # video.video.save(f"{output_dir / fileName}.mp4")
+    # The Gemini platform returns the video itself unless output_gcs_uri is set
     for i, video in enumerate(operation.response.generated_videos, start=1):
-        video_uri = video.video.uri
-        print(f'Downloading video {i} from {video_uri}...')
-        import urllib.request
-        with urllib.request.urlopen(f"{video_uri}&key={GEMINI_API_KEY}") as response:
-            video_data = response.read()
-            filePath = output_dir / f"{fileName}__{i}.mp4"
-            with open(filePath, "wb") as video_file:
-                video_file.write(video_data)
-            print(f"Saved video {i} to {filePath}")
-            saved_paths.append(f"/videos/geminiai/{fileName}__{i}.mp4")
-            # Save prompt when video is actually saved
-            save_prompt(
-                fileName + f"__{i}",
-                text,
-                "geminiai",
-                "generated-videos",
-            )
+        filePath = output_dir / f"{fileName}__{i}.mp4"
+        video.video.save(str(filePath))
+        print(f"Saved video {i} to {filePath}")
+        saved_paths.append(f"/videos/geminiai/{fileName}__{i}.mp4")
+        # Save prompt when video is actually saved
+        save_prompt(
+            fileName + f"__{i}",
+            text,
+            "geminiai",
+            "generated-videos",
+        )
 
     return JsonResponse({'success': True, 'message': saved_paths, 'ai': 'geminiai'})

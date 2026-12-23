@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { DEFAULT_IMAGE_MODEL, imageModelOptions } from "../openaiModels";
+import { geminiGenerateImageOptions } from "../geminiModels";
 
 // const img1 = require("../../src/images/generated-images/geminiai/React vs Vue as giant monsters.png");
 
@@ -55,7 +56,7 @@ const GenerateImage = () => {
         try {
             await fetch("http://127.0.0.1:4010/api/generate-image", {
                 method: "POST",
-                body: JSON.stringify({ prompt: imagePrompt, modelName: aiModel, numberOfImages, resolution }),
+                body: JSON.stringify({ prompt: imagePrompt, modelName: aiModel, resolution }),
                 headers: {
                     "Content-Type": "application/json",
                 },
@@ -177,14 +178,7 @@ const GenerateImage = () => {
                                 value={aiModel}
                                 onChange={(e) => setAiModel(e.target.value)}>
                                 <option value="">Select model</option>
-                                <option value="gemini-3.1-flash-image-preview">
-                                    gemini-3.1-flash-image-preview (Nano Banana 2)
-                                </option>
-                                <option value="gemini-3-pro-image-preview">gemini-3-pro-image-preview</option>
-                                <option value="gemini-2.5-flash-image">gemini-2.5-flash-image</option>
-                                <option value="imagen-4.0-generate-001">imagen-4.0-generate-001</option>
-                                <option value="imagen-3.0-generate-002">imagen-3.0-generate-002</option>
-                                <option value="imagen-3.0-generate-001">imagen-3.0-generate-001</option>
+                                {geminiGenerateImageOptions}
                             </select>
                         </label>
                     </div>
@@ -202,21 +196,6 @@ const GenerateImage = () => {
                             </select>
                         </label>
                     </div>
-                    {aiModel !== "gemini-2.5-flash-image" && (
-                        <div className="form_el">
-                            <label>
-                                <input
-                                    type="number"
-                                    name="numberOfImagesGeminiAi"
-                                    id="numberOfImagesGeminiAi"
-                                    min="1"
-                                    max="4"
-                                    value={numberOfImages}
-                                    onChange={(e) => setNumberOfImages(Number(e.target.value))}
-                                />
-                            </label>
-                        </div>
-                    )}
                     <button onClick={generateImageGeminiAI} className="btn-primary">
                         Generage image GeminiAI
                     </button>

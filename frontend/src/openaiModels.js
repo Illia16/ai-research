@@ -1,3 +1,5 @@
+import { renderModelOptions } from "./modelOptions";
+
 // Shutdown dates: https://developers.openai.com/api/docs/deprecations
 export const DEFAULT_IMAGE_MODEL = "gpt-image-2.6-sunburst";
 
@@ -15,14 +17,5 @@ const videoModels = [
     { id: "sora-2", shutDown: "Sep 24, 2026" },
 ];
 
-const renderOptions = (models) =>
-    models.map(({ id, shutDown }) => (
-        <option key={id} value={id} disabled={Boolean(shutDown)}>
-            {id}
-            {id === DEFAULT_IMAGE_MODEL && " (default)"}
-            {shutDown && ` (deprecated, shut down ${shutDown})`}
-        </option>
-    ));
-
-export const imageModelOptions = renderOptions(imageModels);
-export const videoModelOptions = renderOptions(videoModels);
+export const imageModelOptions = renderModelOptions(imageModels, DEFAULT_IMAGE_MODEL);
+export const videoModelOptions = renderModelOptions(videoModels);

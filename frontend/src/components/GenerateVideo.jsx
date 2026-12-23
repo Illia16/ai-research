@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { videoModelOptions } from "../openaiModels";
+import { geminiVideoOptions } from "../geminiModels";
 
 const GenerateVideo = () => {
     const [ai, setAi] = useState("openai");
@@ -459,11 +460,7 @@ const GenerateVideo = () => {
                                 value={aiModel}
                                 onChange={(e) => setAiModel(e.target.value)}>
                                 <option value="">Select model</option>
-                                <option value="veo-3.1-generate-preview">veo-3.1-generate-preview (default)</option>
-                                <option value="veo-3.1-fast-generate-preview">veo-3.1-fast-generate-preview</option>
-                                <option value="veo-3.0-generate-001">veo-3.0-generate-001</option>
-                                <option value="veo-3.0-fast-generate-001">veo-3.0-fast-generate-001</option>
-                                <option value="veo-2.0-generate-001">veo-2.0-generate-001</option>
+                                {geminiVideoOptions}
                             </select>
                         </label>
                     </div>
@@ -476,11 +473,7 @@ const GenerateVideo = () => {
                                 value={duration_seconds}
                                 onChange={(e) => set_duration_seconds(e.target.value)}>
                                 <option value="">Select seconds</option>
-                                {["veo-2.0-generate-001"].includes(aiModel) ? (
-                                    <option value="5">5 (default)</option>
-                                ) : (
-                                    <option value="4">4 (default)</option>
-                                )}
+                                <option value="4">4 (default)</option>
                                 <option value="6">6</option>
                                 <option value="8">8</option>
                             </select>

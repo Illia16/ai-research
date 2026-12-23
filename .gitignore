@@ -29,6 +29,7 @@ backend/uploads
 
 # Python
 __pycache__
+.venv
 db.sqlite3
 
 frontend/public/images
