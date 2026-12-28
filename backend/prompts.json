@@ -102,6 +102,66 @@
                 "aiModel": "gpt-image-2.6-sunburst",
                 "imageType": "generated-images",
                 "ai": "openai"
+            },
+            "generate_image_of_home_alone___f119cd3f-7973-497d-93c4-7b13268fc0a2": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry riding on their plumbing truck in the street where Kevin and other houses are. Make image of Project Zomboid style, look and feel.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "generate_image_of_home_alone___d5f5f078-7e6c-4eec-bd33-4f758c76624f": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry riding on their plumbing truck in the street where Kevin and other houses are. Make image of Project Zomboid style, look and feel, not pixelated, make sure scale is followed.",
+                "aiModel": "gpt-image-2.6-flare",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "generate_image_of_home_alone___e3465397-061b-4bd5-8b3c-9665e1457452": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry riding on their plumbing truck in the street where Kevin and other houses are. Make image of Project Zomboid style, look and feel, not pixelated, make sure scale is followed.",
+                "aiModel": "gpt-image-2.6-flare",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "generate_image_of_home_alone___bb6c0654-3d69-4e48-879c-abd287b310c6": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry riding on their plumbing truck in the street where Kevin and other houses are. Make image of Project Zomboid style, look and feel, not pixelated, make sure scale is followed.",
+                "aiModel": "gpt-image-2.6-flare",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "generate_image_of_home_alone___4eb290aa-96e9-4763-8994-0c4fd786ea85": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry driving their plumbing truck in the street where Kevin and other houses are. Image must be of the game Project Zomboid style, look and feel. Not pixelated, make sure scale is followed.",
+                "aiModel": "gpt-image-2.6-flare",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "generate_image_of_home_alone___7876e9de-744f-44d0-8cdd-6421807a82ee": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry driving their plumbing truck (must match the one from the movie) in the street where Kevin and other houses are. Image must be of the game Project Zomboid style, look and feel. Not pixelated, make sure scale is followed.",
+                "aiModel": "gpt-image-2.6-flare",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "highresolution_isometric_video_game_screenshot___f3b043cb-958d-41c9-97be-5fc6e8806942": {
+                "prompt": "High-resolution isometric video game screenshot, fixed 2:1 dimetric camera looking down at about 30 degrees, orthographic projection with no perspective distortion. Grounded early-90s survival simulation look: realistic proportions, muted slightly desaturated palette, hand-painted textures, clean crisp edges, simple low-poly characters and vehicles, tile-aligned roads, lawns and walls.\n\nSCENE: A wealthy American suburban street on Christmas Eve night, around 1990. A battered 1980s plumbing van in faded rust-orange and cream crawls along the snowy road with its headlights on. It has a roof rack of copper pipes, a dented bumper and a hand-painted side sign reading \"DRIP & SONS PLUMBING\". Two bumbling burglars are visible through the windshield: the driver, stocky with a ginger moustache and mustard parka, and the passenger, lanky with a green bobble hat and round glasses, pointing at a house.\n\nSETTING: The target is a large two-story grey stone house with a steep slate roof, a wraparound porch and one lit upstairs window with a small child's silhouette. Three or four different large family homes line the street, with driveways, hedges, bare trees, mailboxes and parked period cars.\n\nSCALE: All objects share one consistent scale. Adults are 1.8 m tall, doors 2.1 m, the van 2.2 m tall and 5.5 m long, each house storey 3 m, the road two van-widths plus parking. The van occupies about 15% of the image width.\n\nLIGHTING AND MOOD: Deep blue moonlit night against warm amber windows. Multicolored string lights on roofs and hedges cast soft glows on the snow. Headlight beams catch falling snowflakes. Thick snow on roofs and lawns, tire tracks behind the van, chimney smoke. Cozy, nostalgic holiday comedy with a hint of mischief.\n\nSharp detail, 16:9, no HUD or interface.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "highresolution_isometric_video_game_screenshot___a403d363-a8be-4a51-a2a1-10f652dd362f": {
+                "prompt": "High-resolution isometric video game screenshot, fixed 2:1 dimetric camera looking down at about 30 degrees, orthographic projection with no perspective distortion. Grounded early-90s survival simulation look: realistic proportions, muted slightly desaturated palette, hand-painted textures, clean crisp edges, simple low-poly characters and vehicles, tile-aligned roads, lawns and walls.\n\nSCENE: A wealthy American suburban street on Christmas Eve night, around 1990. A battered 1980s plumbing van in faded rust-orange and cream crawls along the snowy road with its headlights on. It has a roof rack of copper pipes, a dented bumper and a hand-painted side sign reading \"DRIP & SONS PLUMBING\". Two bumbling burglars are visible through the windshield: the driver, stocky with a ginger moustache and mustard parka, and the passenger, lanky with a green bobble hat and round glasses, pointing at a house.\n\nSETTING: The target is a large two-story grey stone house with a steep slate roof, a wraparound porch and one lit upstairs window with a small child's silhouette. Three or four different large family homes line the street, with driveways, hedges, bare trees, mailboxes and parked period cars.\n\nSCALE: All objects share one consistent scale. Adults are 1.8 m tall, doors 2.1 m, the van 2.2 m tall and 5.5 m long, each house storey 3 m, the road two van-widths plus parking. The van occupies about 15% of the image width.\n\nLIGHTING AND MOOD: Deep blue moonlit night against warm amber windows. Multicolored string lights on roofs and hedges cast soft glows on the snow. Headlight beams catch falling snowflakes. Thick snow on roofs and lawns, tire tracks behind the van, chimney smoke. Cozy, nostalgic holiday comedy with a hint of mischief.\n\nSharp detail, 16:9, no HUD or interface.",
+                "aiModel": "gpt-image-2.6-flare",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "unedited_ingame_screenshot_in_the___40baa0fc-0af4-4930-865f-6bdc11af8c1a": {
+                "prompt": "Unedited in-game screenshot in the visual style of Project Zomboid, zoomed out. 2D isometric tile-based PC survival game, fixed 2:1 isometric camera, orthographic, no vanishing point, no depth of field.\n\nRENDERING: Plain, utilitarian, slightly dated game graphics. Buildings are assembled from flat modular wall tiles with straight edges, thin walls and simple repeating siding, brick and shingle textures. Ground is a visible grid of repeating tiles. Vehicles are simple low-poly 3D models with flat, grimy textures. Characters are tiny, realistically proportioned, stiffly posed low-poly figures with no readable facial features. Drab, desaturated colors: grey, brown, dull green, off-white. Flat ambient light, minimal soft shadows, no reflections, no bloom. Smooth high-resolution rendering, not pixel art.\n\nSCENE: Ordinary early-1990s American suburb on a winter night. A dented, faded rust-orange and cream plumbing van with copper pipes on its roof rack and \"DRIP PLUMBING\" on the side drives down a straight asphalt road. Two burglars are barely visible in the front seats, one in a mustard parka, one in a green knit hat. Beside the road is a large, boxy two-storey grey stone house with one lit upstairs window. Similar large houses, driveways, wooden fences, mailboxes, bare trees and parked sedans fill the rest of the frame.\n\nSCALE: Van about 10% of image width, three times as long as an adult is tall. Adults slightly shorter than a door. Each storey about 1.6 adults high.\n\nWINTER NIGHT: Flat white snow tiles with patches of dead grass and asphalt showing through, thin snow on roofs, sparse small snowflakes. Dark blue-grey night tint, with distant areas fading to near black. Dim yellow light from a few windows, weak headlight cones, small dull strings of colored Christmas lights on two houses. Quiet, bleak, slightly eerie.\n\nThe scene fills the whole frame edge to edge, 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "generated-images",
+                "ai": "openai"
+            },
+            "unedited_ingame_screenshot_in_the___98cdb6f7-29ff-4d06-a7bf-984d4c77e8f2": {
+                "prompt": "Unedited in-game screenshot in the visual style of Project Zomboid, zoomed out. 2D isometric tile-based PC survival game, fixed 2:1 isometric camera, orthographic, no vanishing point, no depth of field.\n\nRENDERING: Raw screenshot from a low-budget early-2000s isometric PC game, not an illustration or a 3D render. Buildings, fences, trees and furniture are flat pre-rendered 2D sprites placed on a tile grid, with the same wall, window and roof pieces visibly repeated. Walls are perfectly straight, paper-thin and evenly shaded: one flat tone per wall face, the left-facing side slightly darker than the right. Textures are low-detail, slightly soft and grimy, with faint noise and no fine surface relief. Vehicles and people are basic 3D models with simple painted-on textures, dull matte surfaces and no visible polygon facets. They look slightly pasted on top of the 2D background. No ambient occlusion, no global illumination, no reflections, no rim light, no material shine. Shadows are faint, simple dark blobs under objects. Colors are muddy and low-contrast. Functional and plain, not beautiful or artistic. Slight softness is fine, but no visible square pixels.\n\nSCENE: Ordinary early-1990s American suburb on a winter night. A dented, faded rust-orange and cream plumbing van with copper pipes on its roof rack and \"DRIP PLUMBING\" on the side drives down a straight asphalt road. Two burglars are barely visible in the front seats, one in a mustard parka, one in a green knit hat. Beside the road is a large, boxy two-storey grey stone house with one lit upstairs window. Similar large houses, driveways, wooden fences, mailboxes, bare trees and parked sedans fill the rest of the frame.\n\nSCALE: Van about 10% of image width, three times as long as an adult is tall. Adults slightly shorter than a door. Each storey about 1.6 adults high.\n\nWINTER NIGHT: Flat white snow tiles with patches of dead grass and asphalt showing through, thin snow on roofs, sparse small snowflakes. Dark blue-grey night tint, with distant areas fading to near black. Dim yellow light from a few windows, weak headlight cones, small dull strings of colored Christmas lights on two houses. Quiet, bleak, slightly eerie.\n\nThe scene fills the whole frame edge to edge, 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "generated-images",
+                "ai": "openai"
             }
         },
         "edited-images": {
@@ -155,6 +215,66 @@
             },
             "change_copies_top_left_bottom___a2cde9c2-9809-494e-b7e8-256e82696d35": {
                 "prompt": "Change copies (top left, bottom right, bottom left corners) in this image. Top right: Merry Christmas bottom right: and a Happy New Year 2027! Bottom left: from Illia",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "kevins_family_taken_to_the___cb0fbca7-e61e-4440-a794-9af86072b824": {
+                "prompt": "Kevin's family taken to the airport in Home alone 2. Make image of Project Zomboid style, look and feel.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___1d142b48-67fe-45f3-82c1-81ed6d421e01": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___aa91cf24-123e-4ecd-ac2d-7a0b72ed167e": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___5229583a-6ce0-4cab-8e84-5845a18b4ef3": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___0deb8b59-0035-46bd-817f-71b5ad07d877": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___83669a53-3a67-410d-9674-a85398816f9d": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___684a4bca-e049-410e-867d-a8060df7dfb2": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___1ac0fed1-db86-4566-b973-dcb9950e221e": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___710f9a55-3214-48c5-90ab-2e74582ea08a": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gpt-image-2.6-sunburst",
+                "imageType": "edited-images",
+                "ai": "openai"
+            },
+            "use_the_attached_image_only___205fdb3a-0128-46d3-a84b-5a7b4b4b69c7": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
                 "aiModel": "gpt-image-2.6-sunburst",
                 "imageType": "edited-images",
                 "ai": "openai"
@@ -432,7 +552,7 @@
                 "ai": "geminiai"
             },
             "kids_jumping_into_snowdrifts_having___352ce528-1d7b-4336-b5ae-0625429d302b": {
-                "prompt": "Joyful children are mid-air, leaping into deep, powdery snowdrifts. The scene is set in a vibrant winter wonderland with snow-covered pine trees in the background under a soft, overcast sky. Two children, bundled in colorful winter gear\u2014one in a bright red jacket and blue snow pants, the other in a yellow jacket and green snow pants\u2014are captured at the peak of their jump, arms outstretched and faces beaming with laughter. Snow is exploding around them from their impact, catching the subtle light. The perspective is slightly low-angle, emphasizing the height of their jump and the depth of the snow.",
+                "prompt": "Joyful children are mid-air, leaping into deep, powdery snowdrifts. The scene is set in a vibrant winter wonderland with snow-covered pine trees in the background under a soft, overcast sky. Two children, bundled in colorful winter gear—one in a bright red jacket and blue snow pants, the other in a yellow jacket and green snow pants—are captured at the peak of their jump, arms outstretched and faces beaming with laughter. Snow is exploding around them from their impact, catching the subtle light. The perspective is slightly low-angle, emphasizing the height of their jump and the depth of the snow.",
                 "aiModel": null,
                 "imageType": "generated-images",
                 "ai": "geminiai"
@@ -562,6 +682,36 @@
                 "aiModel": "gemini-3.1-flash-image",
                 "imageType": "generated-images",
                 "ai": "geminiai"
+            },
+            "generate_image_of_home_alone___5763d95d-63d6-496b-b149-8ec7da0dc139": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry riding on their plumbing truck in the street where Kevin and other houses are. Make image of Project Zomboid style, look and feel.",
+                "aiModel": "gemini-3.1-flash-image",
+                "imageType": "generated-images",
+                "ai": "geminiai"
+            },
+            "generate_image_of_home_alone___5be90ce0-0903-4bf1-b340-3d7c5a08560e": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry riding on their plumbing truck in the street where Kevin and other houses are. Make image of Project Zomboid style, look and feel, not pixelated.",
+                "aiModel": "gemini-3.1-flash-image",
+                "imageType": "generated-images",
+                "ai": "geminiai"
+            },
+            "generate_image_of_home_alone___f657bfa0-2f60-42af-98cd-393c3f2139ee": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry riding on their plumbing truck in the street where Kevin and other houses are. Make image of Project Zomboid style, look and feel, not pixelated, make sure scale is followed.",
+                "aiModel": "gemini-3.1-flash-image",
+                "imageType": "generated-images",
+                "ai": "geminiai"
+            },
+            "generate_image_of_home_alone___e651dc79-434d-48b3-be4b-35cbfcf988b2": {
+                "prompt": "Generate image of Home Alone movie Marv and Harry driving their plumbing truck (must match the one from the movie) in the street where Kevin and other houses are. Image must be of the game Project Zomboid style, look and feel. Not pixelated, make sure scale is followed. Must convey the movie feel too: snow, lights etc.",
+                "aiModel": "gemini-3.1-flash-image",
+                "imageType": "generated-images",
+                "ai": "geminiai"
+            },
+            "unedited_in-game_screenshot_in_the___a6795e3e-d477-40f2-a713-91ff74f4255f": {
+                "prompt": "Unedited in-game screenshot in the visual style of Project Zomboid, zoomed out. 2D isometric tile-based PC survival game, fixed 2:1 isometric camera, orthographic, no vanishing point, no depth of field.\n\nRENDERING: Plain, utilitarian, slightly dated game graphics. Buildings are assembled from flat modular wall tiles with straight edges, thin walls and simple repeating siding, brick and shingle textures. Ground is a visible grid of repeating tiles. Vehicles are simple low-poly 3D models with flat, grimy textures. Characters are tiny, realistically proportioned, stiffly posed low-poly figures with no readable facial features. Drab, desaturated colors: grey, brown, dull green, off-white. Flat ambient light, minimal soft shadows, no reflections, no bloom. Smooth high-resolution rendering, not pixel art.\n\nSCENE: Ordinary early-1990s American suburb on a winter night. A dented, faded rust-orange and cream plumbing van with copper pipes on its roof rack and \"DRIP PLUMBING\" on the side drives down a straight asphalt road. Two burglars are barely visible in the front seats, one in a mustard parka, one in a green knit hat. Beside the road is a large, boxy two-storey grey stone house with one lit upstairs window. Similar large houses, driveways, wooden fences, mailboxes, bare trees and parked sedans fill the rest of the frame.\n\nSCALE: Van about 10% of image width, three times as long as an adult is tall. Adults slightly shorter than a door. Each storey about 1.6 adults high.\n\nWINTER NIGHT: Flat white snow tiles with patches of dead grass and asphalt showing through, thin snow on roofs, sparse small snowflakes. Dark blue-grey night tint, with distant areas fading to near black. Dim yellow light from a few windows, weak headlight cones, small dull strings of colored Christmas lights on two houses. Quiet, bleak, slightly eerie.\n\nThe scene fills the whole frame edge to edge, 16:9.",
+                "aiModel": "gemini-3.1-flash-image",
+                "imageType": "generated-images",
+                "ai": "geminiai"
             }
         },
         "edited-images": {
@@ -632,7 +782,7 @@
                 "ai": "geminiai"
             },
             "generate_a_team_fortress_2___97bdc53e-f90c-47c0-8abb-5194573bc4ac": {
-                "prompt": "I\u2019ve transformed you and your friends into the characters you requested! Here is the BLUE team\u2014featuring you all as the Sniper, Heavy, and Medic\u2014pushing the cart on Gold Rush.",
+                "prompt": "I’ve transformed you and your friends into the characters you requested! Here is the BLUE team—featuring you all as the Sniper, Heavy, and Medic—pushing the cart on Gold Rush.",
                 "aiModel": "gemini-3.1-flash-image-preview",
                 "imageType": "edited-images",
                 "ai": "geminiai"
@@ -698,7 +848,7 @@
                 "ai": "geminiai"
             },
             "can_you_make_a_better___ff9ada0f-205d-4887-a3f4-78ce0888b0ed": {
-                "prompt": "I have generated a higher-resolution version of your photo, improving the overall clarity and sharpness to make the details\u2014such as the balloons and the people in the crowd\u2014much more distinct.",
+                "prompt": "I have generated a higher-resolution version of your photo, improving the overall clarity and sharpness to make the details—such as the balloons and the people in the crowd—much more distinct.",
                 "aiModel": "gemini-3.1-flash-image-preview",
                 "imageType": "edited-images",
                 "ai": "geminiai"
@@ -716,8 +866,32 @@
                 "ai": "geminiai"
             },
             "can_you_plz_make_a___e61f45d9-f843-42f4-a81a-64f2928d4db5": {
-                "prompt": "I have enhanced your image for the website. Since I can\u2019t know what your friend actually looks like, I have recreated the pose and attire with a generic subject while significantly improving the resolution and clarity.",
+                "prompt": "I have enhanced your image for the website. Since I can’t know what your friend actually looks like, I have recreated the pose and attire with a generic subject while significantly improving the resolution and clarity.",
                 "aiModel": "gemini-3.1-flash-image-preview",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "this_a_screenshot_from_project___1301815d-546a-419c-ba9e-cee796630e0a": {
+                "prompt": "This a screenshot from Project Zomboid game. These 2 airport cars remind me of Home Alone 2. Can you edit the photo so it preserves Project Zomboid feel but also adds some Home Alone features (copies, vibes form movies etc. ",
+                "aiModel": "gemini-3.1-flash-image",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "generate_image_of_home_alone___7162340d-45bd-462a-a507-23fad3d26998": {
+                "prompt": "**Confirming Image Accuracy**\n\nI am reviewing the generated output to ensure it precisely matches your detailed specifications. The scene, featuring Marv and Harry within the 'OH-KAY Plumbing' van outside Kevin's residence, aligns perfectly with the prompt. The isometric perspective and UI elements are rendered in the requested 'Project Zomboid' style.\n\n",
+                "aiModel": "gemini-3-pro-image",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "use_the_attached_image_only___ba64f8c7-13c6-426e-8244-2f04551f2507": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gemini-3.1-flash-image",
+                "imageType": "edited-images",
+                "ai": "geminiai"
+            },
+            "use_the_attached_image_only___46c87c67-69db-4719-8606-be105e0e428d": {
+                "prompt": "Use the attached image only as a reference for what is in the scene. Rebuild that scene from scratch as a real gameplay screenshot from Project Zomboid (Build 41). Do not apply a filter and do not keep the photo's camera angle.\r\n\r\nCAMERA: Fixed isometric view from high above, looking down diagonally at the street. Orthographic, zoomed far out. No horizon, no sky, no vanishing point. Roads and walls run along the two isometric diagonals. Extend the street naturally beyond the edges of the photo.\r\n\r\nKEEP FROM THE IMAGE: the vehicle's shape, colors and markings, the people's clothing colors and relative builds, the main house's layout, the relative positions of objects, the snow and the lights.\r\n\r\nGAME LOOK: Buildings, fences and trees are flat 2D sprites on a tile grid, with straight, thin walls, one flat tone per wall face, and visibly repeating wall, window and roof pieces. Vehicles and people are basic, matte 3D game models with simple, slightly blurry textures. Muddy, desaturated, low-contrast colors. Flat lighting and faint shadows. Dim yellow windows, with distant areas fading into darkness. Snow is a flat, dull white ground texture with patches of grass and asphalt showing through.\r\n\r\nSCALE: People are tiny, slightly shorter than a door, with no readable facial features. The vehicle is about three times as long as a person is tall and takes up about 10% of the image width. Each house storey is about 1.6 people high.\r\n\r\nAVOID: photographic detail, film grain, glow, reflections, depth of field, glossy 3D render, miniature diorama, cartoon style, faceted low-poly art, pixel art, game interface.\r\n\r\nThe result should look plain, functional and slightly dated, like an ordinary moment captured during play. 16:9.",
+                "aiModel": "gemini-3.1-flash-image",
                 "imageType": "edited-images",
                 "ai": "geminiai"
             }

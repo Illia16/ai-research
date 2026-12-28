@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { videoModelOptions } from "../openaiModels";
-import { geminiVideoOptions } from "../geminiModels";
+import { DEFAULT_GEMINI_VIDEO_MODEL, geminiVideoOptions } from "../geminiModels";
 
 const GenerateVideo = () => {
     const [ai, setAi] = useState("openai");
@@ -41,6 +41,12 @@ const GenerateVideo = () => {
             }
         };
     }, []);
+
+    // Both providers share aiModel, so switch the model together with the provider (OpenAI has no video models left)
+    const handleAiChange = (newAi) => {
+        setAi(newAi);
+        setAiModel(newAi === "geminiai" ? DEFAULT_GEMINI_VIDEO_MODEL : "");
+    };
 
     const listVideosOpenAI = async () => {
         try {
@@ -238,7 +244,7 @@ const GenerateVideo = () => {
                         name="ai"
                         value="openai"
                         checked={ai === "openai"}
-                        onChange={(e) => setAi(e.target.value)}
+                        onChange={(e) => handleAiChange(e.target.value)}
                     />
                     OpenAI
                 </label>
@@ -249,7 +255,7 @@ const GenerateVideo = () => {
                         name="ai"
                         value="geminiai"
                         checked={ai === "geminiai"}
-                        onChange={(e) => setAi(e.target.value)}
+                        onChange={(e) => handleAiChange(e.target.value)}
                     />
                     GeminiAI
                 </label>

@@ -1,5 +1,8 @@
 import { renderModelOptions } from "./modelOptions";
 
+export const DEFAULT_GEMINI_IMAGE_MODEL = "gemini-3.1-flash-image";
+export const DEFAULT_GEMINI_VIDEO_MODEL = "veo-3.1-generate-001";
+
 // Shutdown dates:
 // https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
 // https://aistudio.google.com/docs/deprecations (preview models)
@@ -31,6 +34,12 @@ const videoModels = [
     { id: "veo-2.0-generate-001", shutDown: "Jun 30, 2026" },
 ];
 
-export const geminiGenerateImageOptions = renderModelOptions([...geminiImageModels, ...imagenGenerateModels]);
-export const geminiEditImageOptions = renderModelOptions([...geminiImageModels, ...imagenEditModels]);
-export const geminiVideoOptions = renderModelOptions(videoModels);
+export const geminiGenerateImageOptions = renderModelOptions(
+    [...geminiImageModels, ...imagenGenerateModels],
+    DEFAULT_GEMINI_IMAGE_MODEL
+);
+export const geminiEditImageOptions = renderModelOptions(
+    [...geminiImageModels, ...imagenEditModels],
+    DEFAULT_GEMINI_IMAGE_MODEL
+);
+export const geminiVideoOptions = renderModelOptions(videoModels, DEFAULT_GEMINI_VIDEO_MODEL);

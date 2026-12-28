@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { DEFAULT_IMAGE_MODEL, imageModelOptions } from "../openaiModels";
-import { geminiEditImageOptions } from "../geminiModels";
+import { DEFAULT_GEMINI_IMAGE_MODEL, geminiEditImageOptions } from "../geminiModels";
 
 const EditImage = () => {
     const [ai, setAi] = useState("openai");
@@ -17,6 +17,12 @@ const EditImage = () => {
 
     // geminiai
     const [resolution, setResolution] = useState("");
+
+    // Both providers share aiModel, so switch the model together with the provider
+    const handleAiChange = (newAi) => {
+        setAi(newAi);
+        setAiModel(newAi === "geminiai" ? DEFAULT_GEMINI_IMAGE_MODEL : DEFAULT_IMAGE_MODEL);
+    };
 
     const editImageOpenAI = async () => {
         if (!image || !imageEditPrompt) return;
@@ -83,7 +89,7 @@ const EditImage = () => {
                         name="ai"
                         value="openai"
                         checked={ai === "openai"}
-                        onChange={(e) => setAi(e.target.value)}
+                        onChange={(e) => handleAiChange(e.target.value)}
                     />
                     OpenAI
                 </label>
@@ -94,7 +100,7 @@ const EditImage = () => {
                         name="ai"
                         value="geminiai"
                         checked={ai === "geminiai"}
-                        onChange={(e) => setAi(e.target.value)}
+                        onChange={(e) => handleAiChange(e.target.value)}
                     />
                     GeminiAI
                 </label>

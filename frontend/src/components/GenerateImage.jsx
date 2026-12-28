@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { DEFAULT_IMAGE_MODEL, imageModelOptions } from "../openaiModels";
-import { geminiGenerateImageOptions } from "../geminiModels";
+import { DEFAULT_GEMINI_IMAGE_MODEL, geminiGenerateImageOptions } from "../geminiModels";
 
 // const img1 = require("../../src/images/generated-images/geminiai/React vs Vue as giant monsters.png");
 
@@ -20,6 +20,12 @@ const GenerateImage = () => {
 
     // geminiai
     const [resolution, setResolution] = useState("");
+
+    // Both providers share aiModel, so switch the model together with the provider
+    const handleAiChange = (newAi) => {
+        setAi(newAi);
+        setAiModel(newAi === "geminiai" ? DEFAULT_GEMINI_IMAGE_MODEL : DEFAULT_IMAGE_MODEL);
+    };
 
     const generateImageOpenAI = async () => {
         try {
@@ -81,7 +87,7 @@ const GenerateImage = () => {
                         name="ai"
                         value="openai"
                         checked={ai === "openai"}
-                        onChange={(e) => setAi(e.target.value)}
+                        onChange={(e) => handleAiChange(e.target.value)}
                     />
                     OpenAI
                 </label>
@@ -92,7 +98,7 @@ const GenerateImage = () => {
                         name="ai"
                         value="geminiai"
                         checked={ai === "geminiai"}
-                        onChange={(e) => setAi(e.target.value)}
+                        onChange={(e) => handleAiChange(e.target.value)}
                     />
                     GeminiAI
                 </label>
